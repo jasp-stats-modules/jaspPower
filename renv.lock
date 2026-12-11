@@ -87,6 +87,7 @@
       "RemoteHost": "api.github.com",
       "RemoteUsername": "SamCH93",
       "RemoteRepo": "bfpwr",
+      "RemoteSubdir": "package",
       "RemoteSha": "cf36a7f1190ba392f59541989dda536e4bbb7b6a"
     },
     "bslib": {
